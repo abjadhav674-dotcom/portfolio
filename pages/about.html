@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Learn about Alex Morgan — a full-stack developer with 7+ years of experience in accessible, performant web engineering." />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="About — Alex Morgan" />
+  <meta property="og:description" content="Full-stack developer with 7+ years building accessible, performant web experiences." />
+  <meta property="og:url" content="https://alexmorgan.dev/pages/about.html" />
+  <link rel="canonical" href="https://alexmorgan.dev/pages/about.html" />
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/global.css" />
+  <link rel="stylesheet" href="../css/about.css" />
+  <title>About — Alex Morgan</title>
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container">
+      <a href="../index.html" class="logo" aria-label="Alex Morgan — Home">
+        <span aria-hidden="true">AM</span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <ul role="list">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation menu">
+        <span class="hamburger" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+
+    <section class="page-hero" aria-labelledby="about-heading">
+      <div class="container">
+        <p class="page-hero__label" aria-hidden="true">About</p>
+        <h1 id="about-heading">Developer, engineer,<br />occasional over-thinker.</h1>
+        <p>Seven years building software that respects the people who use it.</p>
+      </div>
+    </section>
+
+    <!-- Bio -->
+    <section class="bio-section" aria-labelledby="bio-heading">
+      <div class="container">
+        <div class="bio-grid">
+          <div class="bio-text">
+            <h2 id="bio-heading" class="sr-only">Biography</h2>
+            <p>
+              I started writing code in 2017, driven by the gap between what most
+              software could do and what it could do for <em>everyone</em>. That
+              early obsession with accessibility has become the thread running
+              through every project I take on.
+            </p>
+            <p>
+              After two years at a HealthTech startup building patient-facing
+              dashboards, I moved into platform engineering at a Series-B fintech
+              where I led a team of four engineers rebuilding the core transaction
+              UI from scratch — WCAG 2.2 AA, 94 Lighthouse performance, shipped
+              on time.
+            </p>
+            <p>
+              Today I'm independent, taking on product and consulting work with
+              teams that care about craft. I also maintain a small open-source
+              design system and write about the invisible work of building
+              accessible software.
+            </p>
+          </div>
+
+          <!-- Photo placeholder (decorative) -->
+          <aside class="bio-photo" aria-hidden="true">
+            <div class="photo-placeholder">AM</div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="skills-section" aria-labelledby="skills-heading">
+      <div class="container">
+        <h2 id="skills-heading">Toolkit</h2>
+
+        <div class="skills-grid">
+          <article class="skill-group" aria-labelledby="sg-frontend">
+            <h3 id="sg-frontend">Frontend</h3>
+            <ul role="list" aria-label="Frontend technologies">
+              <li>React / Next.js</li>
+              <li>TypeScript</li>
+              <li>CSS Modules / PostCSS</li>
+              <li>Storybook</li>
+              <li>D3.js / Recharts</li>
+              <li>Web Accessibility (WCAG 2.2)</li>
+            </ul>
+          </article>
+
+          <article class="skill-group" aria-labelledby="sg-backend">
+            <h3 id="sg-backend">Backend</h3>
+            <ul role="list" aria-label="Backend technologies">
+              <li>Node.js / Express</li>
+              <li>Python / FastAPI</li>
+              <li>PostgreSQL / Redis</li>
+              <li>GraphQL / REST</li>
+              <li>WebSockets</li>
+            </ul>
+          </article>
+
+          <article class="skill-group" aria-labelledby="sg-infra">
+            <h3 id="sg-infra">Infrastructure</h3>
+            <ul role="list" aria-label="Infrastructure technologies">
+              <li>AWS (EC2, RDS, S3, Lambda)</li>
+              <li>Docker / Kubernetes</li>
+              <li>GitHub Actions / CI/CD</li>
+              <li>Terraform</li>
+            </ul>
+          </article>
+
+          <article class="skill-group" aria-labelledby="sg-craft">
+            <h3 id="sg-craft">Craft</h3>
+            <ul role="list" aria-label="Design and craft skills">
+              <li>Design Systems</li>
+              <li>Semantic HTML5</li>
+              <li>Performance Auditing</li>
+              <li>Screen-reader testing</li>
+              <li>Figma / Sketch</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Timeline -->
+    <section class="timeline-section" aria-labelledby="experience-heading">
+      <div class="container">
+        <h2 id="experience-heading">Experience</h2>
+
+        <ol class="timeline" aria-label="Work history">
+          <li class="timeline__item">
+            <article aria-labelledby="job-1">
+              <div class="timeline__date">
+                <time datetime="2022-06">Jun 2022</time> –
+                <span>Present</span>
+              </div>
+              <div class="timeline__body">
+                <h3 id="job-1">Independent Consultant</h3>
+                <p class="timeline__org">Self-employed · Remote</p>
+                <p>
+                  Accessibility audits, design-system architecture, and full-stack
+                  feature development for early-stage SaaS companies.
+                </p>
+              </div>
+            </article>
+          </li>
+
+          <li class="timeline__item">
+            <article aria-labelledby="job-2">
+              <div class="timeline__date">
+                <time datetime="2019-08">Aug 2019</time> –
+                <time datetime="2022-05">May 2022</time>
+              </div>
+              <div class="timeline__body">
+                <h3 id="job-2">Senior Frontend Engineer</h3>
+                <p class="timeline__org">Meridian Financial · San Francisco</p>
+                <p>
+                  Led UI rebuild for the transaction dashboard serving 200k+ users.
+                  Introduced component library, cut bundle size by 38%.
+                </p>
+              </div>
+            </article>
+          </li>
+
+          <li class="timeline__item">
+            <article aria-labelledby="job-3">
+              <div class="timeline__date">
+                <time datetime="2017-03">Mar 2017</time> –
+                <time datetime="2019-07">Jul 2019</time>
+              </div>
+              <div class="timeline__body">
+                <h3 id="job-3">Frontend Developer</h3>
+                <p class="timeline__org">Helix Health · New York</p>
+                <p>
+                  Built patient-facing dashboards for a telehealth platform.
+                  Achieved WCAG 2.1 AA compliance across all patient-facing flows.
+                </p>
+              </div>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Download CV CTA -->
+    <section class="cv-cta" aria-labelledby="cv-heading">
+      <div class="container">
+        <h2 id="cv-heading">Want the full picture?</h2>
+        <p>My résumé covers everything in one page — references available on request.</p>
+        <a
+          href="../assets/alex-morgan-cv.pdf"
+          class="btn btn--primary"
+          download
+          aria-label="Download Alex Morgan's résumé as a PDF"
+        >
+          Download résumé (PDF)
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__inner">
+        <p class="footer__copy">&copy; <span id="year"></span> Alex Morgan. Built with semantic HTML &amp; care.</p>
+        <nav aria-label="Social links">
+          <ul class="footer__social" role="list">
+            <li><a href="https://github.com/alexmorgan" rel="noopener noreferrer" target="_blank" aria-label="GitHub (opens in new tab)">GitHub</a></li>
+            <li><a href="https://linkedin.com/in/alexmorgan" rel="noopener noreferrer" target="_blank" aria-label="LinkedIn (opens in new tab)">LinkedIn</a></li>
+            <li><a href="https://twitter.com/alexmorgan" rel="noopener noreferrer" target="_blank" aria-label="Twitter (opens in new tab)">Twitter</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/nav.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

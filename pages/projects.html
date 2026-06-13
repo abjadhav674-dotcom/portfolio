@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Alex Morgan's project portfolio — full-stack apps, design systems, and open-source tools focused on accessibility and performance." />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Projects — Alex Morgan" />
+  <meta property="og:description" content="Full-stack apps, design systems, and open-source tools focused on accessibility and performance." />
+  <meta property="og:url" content="https://alexmorgan.dev/pages/projects.html" />
+  <link rel="canonical" href="https://alexmorgan.dev/pages/projects.html" />
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/global.css" />
+  <link rel="stylesheet" href="../css/projects.css" />
+  <title>Projects — Alex Morgan</title>
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container">
+      <a href="../index.html" class="logo" aria-label="Alex Morgan — Home">
+        <span aria-hidden="true">AM</span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <ul role="list">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation menu">
+        <span class="hamburger" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+
+    <section class="page-hero" aria-labelledby="projects-heading">
+      <div class="container">
+        <p class="page-hero__label" aria-hidden="true">Projects</p>
+        <h1 id="projects-heading">Things I've shipped.</h1>
+        <p>A selection of product work, tools, and open-source contributions.</p>
+      </div>
+    </section>
+
+    <!-- Filter Controls -->
+    <section class="filter-section" aria-labelledby="filter-label">
+      <div class="container">
+        <div class="filter-bar" role="group" aria-labelledby="filter-label">
+          <span id="filter-label" class="filter-label">Filter by type:</span>
+          <ul class="filter-list" role="list">
+            <li>
+              <button class="filter-btn is-active" data-filter="all" aria-pressed="true">
+                All
+              </button>
+            </li>
+            <li>
+              <button class="filter-btn" data-filter="web-app" aria-pressed="false">
+                Web App
+              </button>
+            </li>
+            <li>
+              <button class="filter-btn" data-filter="design-system" aria-pressed="false">
+                Design System
+              </button>
+            </li>
+            <li>
+              <button class="filter-btn" data-filter="open-source" aria-pressed="false">
+                Open Source
+              </button>
+            </li>
+            <li>
+              <button class="filter-btn" data-filter="api" aria-pressed="false">
+                API
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Project Grid -->
+    <section class="projects-grid-section" aria-labelledby="projects-list-label">
+      <div class="container">
+        <h2 id="projects-list-label" class="sr-only">All projects</h2>
+
+        <!-- Live region to announce filter results -->
+        <div aria-live="polite" aria-atomic="true" class="sr-only" id="filter-status"></div>
+
+        <ol class="projects-grid" role="list">
+
+          <li id="clearpath" data-category="web-app">
+            <article class="project-card" aria-labelledby="pc-clearpath">
+              <div class="project-card__header">
+                <span class="project-card__tag">Web App</span>
+                <span class="project-card__year">2024</span>
+              </div>
+              <h3 id="pc-clearpath" class="project-card__title">ClearPath</h3>
+              <p class="project-card__subtitle">Accessible Finance Dashboard</p>
+              <p class="project-card__desc">
+                A real-time budgeting and financial tracking app designed from the ground
+                up for users with visual impairments. WCAG 2.2 AA certified,
+                full keyboard navigation, and comprehensive screen-reader support.
+              </p>
+              <ul class="project-card__stack" aria-label="Technologies">
+                <li>React</li><li>D3.js</li><li>Express</li><li>PostgreSQL</li>
+              </ul>
+              <div class="project-card__links">
+                <a href="https://clearpath.example.com" rel="noopener noreferrer" target="_blank"
+                   aria-label="View ClearPath live demo (opens in new tab)" class="btn btn--primary">
+                  Live demo
+                </a>
+                <a href="https://github.com/alexmorgan/clearpath" rel="noopener noreferrer" target="_blank"
+                   aria-label="ClearPath GitHub source code (opens in new tab)" class="btn btn--ghost">
+                  Source
+                </a>
+              </div>
+            </article>
+          </li>
+
+          <li id="vanta" data-category="design-system">
+            <article class="project-card" aria-labelledby="pc-vanta">
+              <div class="project-card__header">
+                <span class="project-card__tag">Design System</span>
+                <span class="project-card__year">2024</span>
+              </div>
+              <h3 id="pc-vanta" class="project-card__title">Vanta UI</h3>
+              <p class="project-card__subtitle">Accessible Component Library</p>
+              <p class="project-card__desc">
+                58 production-ready components with full keyboard navigation, colour-contrast
+                tokens meeting WCAG 3.0 APCA targets, and auto-generated Storybook docs.
+                Adopted by 3 product teams.
+              </p>
+              <ul class="project-card__stack" aria-label="Technologies">
+                <li>TypeScript</li><li>CSS Modules</li><li>Storybook</li><li>Jest</li>
+              </ul>
+              <div class="project-card__links">
+                <a href="https://vanta-ui.example.com" rel="noopener noreferrer" target="_blank"
+                   aria-label="Vanta UI documentation (opens in new tab)" class="btn btn--primary">
+                  Docs
+                </a>
+                <a href="https://github.com/alexmorgan/vanta-ui" rel="noopener noreferrer" target="_blank"
+                   aria-label="Vanta UI GitHub source (opens in new tab)" class="btn btn--ghost">
+                  Source
+                </a>
+              </div>
+            </article>
+          </li>
+
+          <li id="echo" data-category="api">
+            <article class="project-card" aria-labelledby="pc-echo">
+              <div class="project-card__header">
+                <span class="project-card__tag">API</span>
+                <span class="project-card__year">2023</span>
+              </div>
+              <h3 id="pc-echo" class="project-card__title">Echo</h3>
+              <p class="project-card__subtitle">Real-time Collaboration API</p>
+              <p class="project-card__desc">
+                WebSocket-based collaborative editing infrastructure with
+                sub-50 ms sync latency, conflict-free CRDT-based merging,
+                and a plug-in presence system.
+              </p>
+              <ul class="project-card__stack" aria-label="Technologies">
+                <li>Node.js</li><li>WebSockets</li><li>Redis</li><li>CRDT</li>
+              </ul>
+              <div class="project-card__links">
+                <a href="https://github.com/alexmorgan/echo" rel="noopener noreferrer" target="_blank"
+                   aria-label="Echo source code on GitHub (opens in new tab)" class="btn btn--primary">
+                  Source
+                </a>
+              </div>
+            </article>
+          </li>
+
+          <li data-category="open-source">
+            <article class="project-card" aria-labelledby="pc-axe-reporter">
+              <div class="project-card__header">
+                <span class="project-card__tag">Open Source</span>
+                <span class="project-card__year">2023</span>
+              </div>
+              <h3 id="pc-axe-reporter" class="project-card__title">axe-reporter</h3>
+              <p class="project-card__subtitle">CI Accessibility Reporter</p>
+              <p class="project-card__desc">
+                GitHub Action that runs axe-core on every PR and posts a
+                structured accessibility report as a PR comment. Zero config,
+                200+ stars.
+              </p>
+              <ul class="project-card__stack" aria-label="Technologies">
+                <li>Node.js</li><li>axe-core</li><li>GitHub Actions</li>
+              </ul>
+              <div class="project-card__links">
+                <a href="https://github.com/alexmorgan/axe-reporter" rel="noopener noreferrer" target="_blank"
+                   aria-label="axe-reporter GitHub repository (opens in new tab)" class="btn btn--primary">
+                  Source
+                </a>
+              </div>
+            </article>
+          </li>
+
+          <li data-category="web-app">
+            <article class="project-card" aria-labelledby="pc-folio">
+              <div class="project-card__header">
+                <span class="project-card__tag">Web App</span>
+                <span class="project-card__year">2022</span>
+              </div>
+              <h3 id="pc-folio" class="project-card__title">Folio</h3>
+              <p class="project-card__subtitle">Investment Portfolio Tracker</p>
+              <p class="project-card__desc">
+                Multi-brokerage portfolio tracker with real-time data and
+                tax-lot tracking. 100% keyboard navigable, supports screen
+                readers with meaningful live regions for price updates.
+              </p>
+              <ul class="project-card__stack" aria-label="Technologies">
+                <li>Next.js</li><li>Prisma</li><li>tRPC</li><li>WebSockets</li>
+              </ul>
+              <div class="project-card__links">
+                <a href="https://folio.example.com" rel="noopener noreferrer" target="_blank"
+                   aria-label="Folio live demo (opens in new tab)" class="btn btn--primary">
+                  Live demo
+                </a>
+              </div>
+            </article>
+          </li>
+
+          <li data-category="open-source">
+            <article class="project-card" aria-labelledby="pc-token-pipe">
+              <div class="project-card__header">
+                <span class="project-card__tag">Open Source</span>
+                <span class="project-card__year">2022</span>
+              </div>
+              <h3 id="pc-token-pipe" class="project-card__title">token-pipe</h3>
+              <p class="project-card__subtitle">Design Token Transform CLI</p>
+              <p class="project-card__desc">
+                CLI tool that transforms Figma Token Studio exports into
+                CSS custom properties, JS objects, and Tailwind config
+                with automatic APCA contrast validation.
+              </p>
+              <ul class="project-card__stack" aria-label="Technologies">
+                <li>Node.js</li><li>CLI</li><li>APCA</li>
+              </ul>
+              <div class="project-card__links">
+                <a href="https://github.com/alexmorgan/token-pipe" rel="noopener noreferrer" target="_blank"
+                   aria-label="token-pipe GitHub repository (opens in new tab)" class="btn btn--primary">
+                  Source
+                </a>
+              </div>
+            </article>
+          </li>
+
+        </ol>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__inner">
+        <p class="footer__copy">&copy; <span id="year"></span> Alex Morgan. Built with semantic HTML &amp; care.</p>
+        <nav aria-label="Social links">
+          <ul class="footer__social" role="list">
+            <li><a href="https://github.com/alexmorgan" rel="noopener noreferrer" target="_blank" aria-label="GitHub (opens in new tab)">GitHub</a></li>
+            <li><a href="https://linkedin.com/in/alexmorgan" rel="noopener noreferrer" target="_blank" aria-label="LinkedIn (opens in new tab)">LinkedIn</a></li>
+            <li><a href="https://twitter.com/alexmorgan" rel="noopener noreferrer" target="_blank" aria-label="Twitter (opens in new tab)">Twitter</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/nav.js"></script>
+  <script src="../js/filter.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

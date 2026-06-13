@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Alex Morgan — Full-Stack Developer & UI Engineer crafting accessible, performant web experiences. Available for freelance and full-time opportunities." />
+  <meta name="keywords" content="full-stack developer, UI engineer, web accessibility, React, Node.js, portfolio" />
+  <meta name="author" content="Alex Morgan" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://alexmorgan.dev/" />
+  <meta property="og:title" content="Alex Morgan — Full-Stack Developer & UI Engineer" />
+  <meta property="og:description" content="Crafting accessible, performant web experiences. Available for freelance and full-time opportunities." />
+  <meta property="og:image" content="https://alexmorgan.dev/assets/og-image.jpg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Alex Morgan — Full-Stack Developer" />
+  <meta name="twitter:description" content="Crafting accessible, performant web experiences." />
+  <meta name="twitter:image" content="https://alexmorgan.dev/assets/og-image.jpg" />
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://alexmorgan.dev/" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
+
+  <!-- Preconnect for fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/home.css" />
+
+  <title>Alex Morgan — Full-Stack Developer & UI Engineer</title>
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Alex Morgan",
+    "url": "https://alexmorgan.dev",
+    "jobTitle": "Full-Stack Developer & UI Engineer",
+    "sameAs": [
+      "https://github.com/alexmorgan",
+      "https://linkedin.com/in/alexmorgan"
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <!-- Skip Navigation -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Site Header -->
+  <header class="site-header" role="banner">
+    <div class="container">
+      <a href="index.html" class="logo" aria-label="Alex Morgan — Home">
+        <span aria-hidden="true">AM</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <ul role="list">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="pages/about.html">About</a></li>
+          <li><a href="pages/projects.html">Projects</a></li>
+          <li><a href="pages/blog.html">Blog</a></li>
+          <li><a href="pages/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button
+        class="nav-toggle"
+        aria-controls="site-nav"
+        aria-expanded="false"
+        aria-label="Open navigation menu"
+      >
+        <span class="hamburger" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content" tabindex="-1">
+
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="hero__eyebrow" aria-hidden="true">Available for work</div>
+        <h1 id="hero-heading" class="hero__headline">
+          I build things<br />
+          <em>people can use.</em>
+        </h1>
+        <p class="hero__sub">
+          Full-stack developer and UI engineer focused on accessibility,
+          performance, and clean systems. Based in San Francisco.
+        </p>
+        <div class="hero__actions">
+          <a href="pages/projects.html" class="btn btn--primary">
+            View my work
+            <span aria-hidden="true">→</span>
+          </a>
+          <a href="pages/contact.html" class="btn btn--ghost">Get in touch</a>
+        </div>
+      </div>
+      <div class="hero__ticker" aria-hidden="true">
+        <div class="ticker__track">
+          <span>React</span><span>·</span>
+          <span>Node.js</span><span>·</span>
+          <span>TypeScript</span><span>·</span>
+          <span>PostgreSQL</span><span>·</span>
+          <span>Accessibility</span><span>·</span>
+          <span>Design Systems</span><span>·</span>
+          <span>React</span><span>·</span>
+          <span>Node.js</span><span>·</span>
+          <span>TypeScript</span><span>·</span>
+          <span>PostgreSQL</span><span>·</span>
+          <span>Accessibility</span><span>·</span>
+          <span>Design Systems</span><span>·</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Work -->
+    <section class="work-preview" aria-labelledby="work-heading">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="work-heading">Selected Work</h2>
+          <a href="pages/projects.html" class="section-link" aria-label="View all projects">
+            All projects <span aria-hidden="true">→</span>
+          </a>
+        </header>
+
+        <ol class="project-list" role="list" aria-label="Featured projects">
+          <li class="project-item">
+            <article aria-labelledby="proj-1-title">
+              <div class="project-item__meta">
+                <span class="project-item__year">2024</span>
+                <span class="project-item__tag">Web App</span>
+              </div>
+              <h3 id="proj-1-title" class="project-item__title">
+                <a href="pages/projects.html#clearpath">ClearPath — Finance Dashboard</a>
+              </h3>
+              <p class="project-item__desc">
+                Accessible, real-time budgeting app for visually impaired users.
+                WCAG 2.2 AA certified, serving 12 k+ monthly users.
+              </p>
+              <ul class="project-item__stack" aria-label="Technologies used">
+                <li>React</li>
+                <li>D3.js</li>
+                <li>Express</li>
+                <li>PostgreSQL</li>
+              </ul>
+            </article>
+          </li>
+
+          <li class="project-item">
+            <article aria-labelledby="proj-2-title">
+              <div class="project-item__meta">
+                <span class="project-item__year">2024</span>
+                <span class="project-item__tag">Design System</span>
+              </div>
+              <h3 id="proj-2-title" class="project-item__title">
+                <a href="pages/projects.html#vanta">Vanta UI — Component Library</a>
+              </h3>
+              <p class="project-item__desc">
+                58-component library with full keyboard navigation, colour-contrast
+                tokens, and Storybook documentation adopted by three product teams.
+              </p>
+              <ul class="project-item__stack" aria-label="Technologies used">
+                <li>TypeScript</li>
+                <li>Storybook</li>
+                <li>CSS Modules</li>
+              </ul>
+            </article>
+          </li>
+
+          <li class="project-item">
+            <article aria-labelledby="proj-3-title">
+              <div class="project-item__meta">
+                <span class="project-item__year">2023</span>
+                <span class="project-item__tag">API</span>
+              </div>
+              <h3 id="proj-3-title" class="project-item__title">
+                <a href="pages/projects.html#echo">Echo — Real-time Collaboration API</a>
+              </h3>
+              <p class="project-item__desc">
+                WebSocket-based collaborative editing infrastructure powering
+                sub-50 ms sync latency across distributed teams.
+              </p>
+              <ul class="project-item__stack" aria-label="Technologies used">
+                <li>Node.js</li>
+                <li>WebSockets</li>
+                <li>Redis</li>
+              </ul>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- About Teaser -->
+    <section class="about-teaser" aria-labelledby="about-teaser-heading">
+      <div class="container">
+        <div class="about-teaser__inner">
+          <div class="about-teaser__content">
+            <h2 id="about-teaser-heading">Built on curiosity,<br />refined by craft.</h2>
+            <p>
+              Seven years shipping production software across fintech, health-tech,
+              and SaaS. I care about the invisible work — performance budgets,
+              semantic markup, the keyboard user three pages deep.
+            </p>
+            <a href="pages/about.html" class="btn btn--outline">
+              More about me <span aria-hidden="true">→</span>
+            </a>
+          </div>
+          <aside class="about-teaser__stats" aria-label="Career highlights">
+            <dl>
+              <div class="stat">
+                <dt>Years of experience</dt>
+                <dd>7+</dd>
+              </div>
+              <div class="stat">
+                <dt>Projects shipped</dt>
+                <dd>40+</dd>
+              </div>
+              <div class="stat">
+                <dt>Open-source contributions</dt>
+                <dd>200+</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Latest Writing -->
+    <section class="writing-preview" aria-labelledby="writing-heading">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="writing-heading">Latest Writing</h2>
+          <a href="pages/blog.html" class="section-link" aria-label="Read all articles">
+            All articles <span aria-hidden="true">→</span>
+          </a>
+        </header>
+
+        <ol class="article-list" role="list" aria-label="Recent blog posts">
+          <li>
+            <article aria-labelledby="art-1-title">
+              <time datetime="2024-11-12" class="article-date">Nov 12, 2024</time>
+              <h3 id="art-1-title">
+                <a href="pages/blog.html#focus-management">
+                  Focus Management in Single-Page Applications
+                </a>
+              </h3>
+            </article>
+          </li>
+          <li>
+            <article aria-labelledby="art-2-title">
+              <time datetime="2024-10-05" class="article-date">Oct 5, 2024</time>
+              <h3 id="art-2-title">
+                <a href="pages/blog.html#aria-live">
+                  When (and When Not) to Use aria-live Regions
+                </a>
+              </h3>
+            </article>
+          </li>
+          <li>
+            <article aria-labelledby="art-3-title">
+              <time datetime="2024-09-18" class="article-date">Sep 18, 2024</time>
+              <h3 id="art-3-title">
+                <a href="pages/blog.html#colour-tokens">
+                  Designing a Colour Token System That Scales
+                </a>
+              </h3>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="cta-banner" aria-labelledby="cta-heading">
+      <div class="container">
+        <h2 id="cta-heading">Let's build something worth using.</h2>
+        <a href="pages/contact.html" class="btn btn--primary btn--large">
+          Start a conversation <span aria-hidden="true">→</span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__inner">
+        <p class="footer__copy">
+          &copy; <span id="year"></span> Alex Morgan. Built with semantic HTML &amp; care.
+        </p>
+        <nav aria-label="Social links">
+          <ul class="footer__social" role="list">
+            <li>
+              <a href="https://github.com/alexmorgan" rel="noopener noreferrer" target="_blank"
+                 aria-label="GitHub profile (opens in new tab)">GitHub</a>
+            </li>
+            <li>
+              <a href="https://linkedin.com/in/alexmorgan" rel="noopener noreferrer" target="_blank"
+                 aria-label="LinkedIn profile (opens in new tab)">LinkedIn</a>
+            </li>
+            <li>
+              <a href="https://twitter.com/alexmorgan" rel="noopener noreferrer" target="_blank"
+                 aria-label="Twitter / X profile (opens in new tab)">Twitter</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/nav.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact Alex Morgan — available for full-stack development projects, accessibility audits, and consulting." />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Contact — Alex Morgan" />
+  <meta property="og:description" content="Available for full-stack development projects, accessibility audits, and consulting." />
+  <meta property="og:url" content="https://alexmorgan.dev/pages/contact.html" />
+  <link rel="canonical" href="https://alexmorgan.dev/pages/contact.html" />
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/global.css" />
+  <link rel="stylesheet" href="../css/contact.css" />
+  <title>Contact — Alex Morgan</title>
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container">
+      <a href="../index.html" class="logo" aria-label="Alex Morgan — Home">
+        <span aria-hidden="true">AM</span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <ul role="list">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation menu">
+        <span class="hamburger" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+
+    <section class="page-hero" aria-labelledby="contact-heading">
+      <div class="container">
+        <p class="page-hero__label" aria-hidden="true">Contact</p>
+        <h1 id="contact-heading">Let's work together.</h1>
+        <p>Open to freelance projects, consulting, and full-time opportunities.</p>
+      </div>
+    </section>
+
+    <!-- Contact Layout -->
+    <div class="contact-layout">
+      <div class="container">
+        <div class="contact-grid">
+
+          <!-- Contact Info -->
+          <aside class="contact-info" aria-labelledby="contact-info-heading">
+            <h2 id="contact-info-heading">Get in touch</h2>
+            <p>
+              I typically respond within one business day. For urgent enquiries,
+              email is fastest.
+            </p>
+
+            <address>
+              <ul class="contact-links" role="list">
+                <li>
+                  <a href="mailto:hello@alexmorgan.dev" aria-label="Email Alex Morgan">
+                    <span class="contact-link__icon" aria-hidden="true">✉</span>
+                    hello@alexmorgan.dev
+                  </a>
+                </li>
+                <li>
+                  <a href="https://linkedin.com/in/alexmorgan" rel="noopener noreferrer" target="_blank"
+                     aria-label="Connect on LinkedIn (opens in new tab)">
+                    <span class="contact-link__icon" aria-hidden="true">in</span>
+                    linkedin.com/in/alexmorgan
+                  </a>
+                </li>
+                <li>
+                  <a href="https://github.com/alexmorgan" rel="noopener noreferrer" target="_blank"
+                     aria-label="GitHub profile (opens in new tab)">
+                    <span class="contact-link__icon" aria-hidden="true">gh</span>
+                    github.com/alexmorgan
+                  </a>
+                </li>
+              </ul>
+            </address>
+
+            <div class="availability-badge" role="status" aria-live="polite">
+              <span class="availability-dot" aria-hidden="true"></span>
+              <span>Available from January 2025</span>
+            </div>
+          </aside>
+
+          <!-- Contact Form -->
+          <section aria-labelledby="form-heading">
+            <h2 id="form-heading" class="sr-only">Send a message</h2>
+
+            <!-- Success message (hidden by default) -->
+            <div
+              id="form-success"
+              class="form-success"
+              role="alert"
+              aria-live="assertive"
+              hidden
+              tabindex="-1"
+            >
+              <strong>Message sent!</strong>
+              <p>Thanks for reaching out. I'll get back to you within one business day.</p>
+            </div>
+
+            <!-- Error summary (populated by JS) -->
+            <div
+              id="error-summary"
+              class="error-summary"
+              role="alert"
+              aria-live="assertive"
+              aria-labelledby="error-summary-title"
+              hidden
+              tabindex="-1"
+            >
+              <h3 id="error-summary-title">There are errors in your form</h3>
+              <ul id="error-list" role="list" aria-label="List of errors"></ul>
+            </div>
+
+            <form
+              id="contact-form"
+              class="contact-form"
+              novalidate
+              aria-describedby="form-required-note"
+            >
+              <p id="form-required-note" class="form-note">
+                Fields marked <span aria-label="required" class="required-asterisk">*</span> are required.
+              </p>
+
+              <!-- Name -->
+              <div class="form-field" id="field-name">
+                <label for="name">
+                  Full name
+                  <span class="required-mark" aria-hidden="true">*</span>
+                </label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  autocomplete="name"
+                  required
+                  aria-required="true"
+                  aria-describedby="name-error"
+                  placeholder="Jane Smith"
+                />
+                <span class="field-error" id="name-error" role="alert" aria-live="polite"></span>
+              </div>
+
+              <!-- Email -->
+              <div class="form-field" id="field-email">
+                <label for="email">
+                  Email address
+                  <span class="required-mark" aria-hidden="true">*</span>
+                </label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  autocomplete="email"
+                  required
+                  aria-required="true"
+                  aria-describedby="email-hint email-error"
+                  placeholder="jane@company.com"
+                />
+                <span class="field-hint" id="email-hint">I'll only use this to reply to you.</span>
+                <span class="field-error" id="email-error" role="alert" aria-live="polite"></span>
+              </div>
+
+              <!-- Project type -->
+              <div class="form-field" id="field-type">
+                <label for="project-type">
+                  What can I help with?
+                  <span class="required-mark" aria-hidden="true">*</span>
+                </label>
+                <select
+                  id="project-type"
+                  name="project-type"
+                  required
+                  aria-required="true"
+                  aria-describedby="type-error"
+                >
+                  <option value="" disabled selected>Select an option</option>
+                  <option value="full-stack">Full-stack development</option>
+                  <option value="accessibility">Accessibility audit</option>
+                  <option value="design-system">Design system</option>
+                  <option value="consulting">Consulting</option>
+                  <option value="other">Something else</option>
+                </select>
+                <span class="field-error" id="type-error" role="alert" aria-live="polite"></span>
+              </div>
+
+              <!-- Budget -->
+              <div class="form-field" id="field-budget">
+                <label for="budget">Approximate budget</label>
+                <select id="budget" name="budget" autocomplete="off">
+                  <option value="" disabled selected>Select a range</option>
+                  <option value="lt-5k">Less than $5,000</option>
+                  <option value="5k-15k">$5,000 – $15,000</option>
+                  <option value="15k-50k">$15,000 – $50,000</option>
+                  <option value="gt-50k">$50,000+</option>
+                  <option value="unknown">Not sure yet</option>
+                </select>
+              </div>
+
+              <!-- Message -->
+              <div class="form-field" id="field-message">
+                <label for="message">
+                  Message
+                  <span class="required-mark" aria-hidden="true">*</span>
+                </label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="6"
+                  required
+                  aria-required="true"
+                  aria-describedby="message-hint message-error"
+                  placeholder="Tell me about your project, timeline, and any technical constraints…"
+                ></textarea>
+                <span class="field-hint" id="message-hint">
+                  Minimum 20 characters. The more detail the better.
+                </span>
+                <span class="field-error" id="message-error" role="alert" aria-live="polite"></span>
+              </div>
+
+              <!-- Honeypot (spam prevention — hidden from all users) -->
+              <div class="form-field" aria-hidden="true" style="display:none;">
+                <label for="website">Website (leave blank)</label>
+                <input type="text" id="website" name="website" tabindex="-1" autocomplete="off" />
+              </div>
+
+              <!-- Submit -->
+              <div class="form-actions">
+                <button type="submit" class="btn btn--primary btn--large" id="submit-btn">
+                  <span class="btn-label">Send message</span>
+                  <span class="btn-loading" aria-hidden="true" hidden>Sending…</span>
+                </button>
+              </div>
+            </form>
+          </section>
+
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__inner">
+        <p class="footer__copy">&copy; <span id="year"></span> Alex Morgan. Built with semantic HTML &amp; care.</p>
+        <nav aria-label="Social links">
+          <ul class="footer__social" role="list">
+            <li><a href="https://github.com/alexmorgan" rel="noopener noreferrer" target="_blank" aria-label="GitHub (opens in new tab)">GitHub</a></li>
+            <li><a href="https://linkedin.com/in/alexmorgan" rel="noopener noreferrer" target="_blank" aria-label="LinkedIn (opens in new tab)">LinkedIn</a></li>
+            <li><a href="https://twitter.com/alexmorgan" rel="noopener noreferrer" target="_blank" aria-label="Twitter (opens in new tab)">Twitter</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/nav.js"></script>
+  <script src="../js/form.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
